@@ -3,7 +3,7 @@
 **The municipality's own system for road damage: AI agents find it from a dashcam, and staff take each report from
 review through inspection to a repair that RoadSense checks on its own.**
 
-Cognizant BrAInstorm Challenge 2026 · Agentic AI for Good · tracks: Public Services, Sustainability
+🏆 **2nd Prize, Cognizant BrAInstorm Challenge 2026** · Agentic AI for Good · tracks: Public Services, Sustainability
 
 Halifax logged 3,203 pothole reports between January 1 and March 19, 2026, and says the count includes the same
 pothole reported several times and potholes on provincial roads it does not maintain
